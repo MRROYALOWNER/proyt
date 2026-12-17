@@ -1,0 +1,2 @@
+BOT_TOKEN = "9092954772:AAFpq9_MDc5hDzcNCQOXkg12e7vPEJX5_dw"
+ADMIN_IDS = [5300458939, 5300458939]  # replace with your Telegram user ID(s)
